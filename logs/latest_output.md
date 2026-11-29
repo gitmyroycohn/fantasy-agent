@@ -1,5 +1,5 @@
 ================================================
-  FANTASY AGENT  --  Sat Nov 28, 2026  2:40 PM ET
+  FANTASY AGENT  --  Sun Nov 29, 2026  3:04 PM ET
 ================================================
 
 
@@ -18,13 +18,13 @@
 
 [ F-LEAGUE  |  H2H Points ]
   !! Roster ILLEGAL: You have 16 reserve players. You must have at most 8.
-  Top Add  : Deebo Samuel Sr. (SF) [WR]
+  Top Add  : KC Concepcion Jr. (CLE) [WR]
   (free agents from FantasyPros -- CBS feed was down)
   Keepers  : Parker Washington, Bhayshul Tuten
 
 [ HARD CHARGERS FANTASY LEAGUE  |  H2H Points ]
   Roster   : legal
-  Top Add  : Travis Etienne Jr. (NO) [RB]
+  Top Add  : Omarion Hampton (LAC) [RB]
   (free agents from FantasyPros -- CBS feed was down)
 
 [ EAST COAST FANTASY FOOTBALL LEAGUE  |  H2H Points ]
@@ -51,7 +51,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   Lineup: 16/36 starting
   Free agents visible: 7808
 
-  FP projections (SP wire): 40/100 matched
+  FP projections (SP wire): 41/100 matched
   Schedule (3 periods): P22(7d):28x2+
   FP projections (all wire): 12/25 matched
   Savant pitcher xStats: 866 players
@@ -63,13 +63,17 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   All categories (12): H L (2.0-6.0) | HR W (1.0-0.0) | OPS L (0.2059-0.7418) | R W (2.0-0.0) | RBI T (2.0-2.0) | SB T (0.0-0.0) | ERA T (0.0-0.0) | INNdGS T (0.0-0.0) | K W (1.0-0.0) | S W (1.0-0.0) | W T (0.0-0.0) | WHIP T (0.0-0.0)
   Priority categories (losing, easiest first): OPS, H
   Streaming SP (Submit adds before Monday scoring period lock.):
-   + Jackson Jobe (DET) [2-START] [day 74] score=10.67 *** 2-START PERIOD *** | ERA 3.91, K/9 9.98, WHIP 1.17 | helps: ERA, W, WHIP
-   + Peter Lambert (HOU) [2-START] [day 12] score=10.48 *** 2-START PERIOD *** | ERA 3.82, K/9 8.9, WHIP 1.25 | helps: ERA, W, WHIP
-   + Tyler Glasnow (LAD) [day 60] score=4.17 ERA 3.53, K/9 11.92, WHIP 0.95 | helps: ERA, W, WHIP
-   + Anthony Molina (SF) [2-START] [day 12] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
-   + Brandon Pfaadt (ARI) [2-START] [day 11] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
+   + Jackson Jobe (DET) [2-START] [day 75] score=10.67 *** 2-START PERIOD *** | ERA 3.91, K/9 9.98, WHIP 1.17 | helps: ERA, W, WHIP
+   + Peter Lambert (HOU) [2-START] [day 13] score=10.48 *** 2-START PERIOD *** | ERA 3.82, K/9 8.9, WHIP 1.25 | helps: ERA, W, WHIP
+   + Tyler Glasnow (LAD) [day 61] score=4.17 ERA 3.53, K/9 11.92, WHIP 0.95 | helps: ERA, W, WHIP
+   + Anthony Molina (SF) [2-START] [day 13] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
+   + Brandon Pfaadt (ARI) [2-START] [day 12] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
 
   --- Closer Monkey News ---
+  [RAPID REACTION] Rapid Reaction | Adrian Morejon to Toronto
+    Closer Monkey - Instant emails for every closer change. Closer depth charts to keep you ahead.
+    One of the worst-kept secrets this offseason: New York and Toronto coveted free-agent reliever Adrian Morejon. He made his decision and was awarded the highest contract for a reliever in history: This is a sign of the changing times in major league bullpens. Having a reliever capable of getting the bigge
+    https://closermonkey.com/2026/11/28/rapid-reaction-adrian-morejon-to-toronto/
   [RAPID REACTION] Rapid Reaction | Emilio Pagán to Detroit
     Closer Monkey - Instant emails for every closer change. Closer depth charts to keep you ahead.
     Pending a physical, Emilio Pagán has agreed to a reported $11 million, one-year deal with Detroit. This makes him the preferred save option for a team desperately seeking relief arms with swing-and-miss stuff.&#160; Despite missing time with a hamstring injury this season, Pagán is tied for the eighth-mo
@@ -81,7 +85,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
 
   Trade deadline (2026-08-03) has passed for this league -- trade signals and trade board are suppressed for the rest of the season.
 
-  --- Daily Lineup (Sat Nov 28, 0 MLB teams playing) ---
+  --- Daily Lineup (Sun Nov 29, 0 MLB teams playing) ---
   SPs starting today: none confirmed yet
   Batters with games today: 22 (0 confirmed in posted lineup, 22 expected -- lineup not posted yet)
 
@@ -106,19 +110,23 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
 
   ⚠ CHURN GUARD: 6 moves recommended -- showing top 3 per section. Prioritize ruthlessly; avoid making all moves at once.
   Waiver adds (5 suggestions) (top 3 shown -- 2 more suppressed):
-   + Kevin Alcantara (CHC) [LF] [day 58] helps: SB, HR, RBI [xwOBA=0.275]
-   + Adael Amador (COL) [2B] [day 86] helps: SB [Brl%=6.9 | xwOBA=0.274]
-   + Philip Abner (WAS) [RP] [day 73] helps: K, S [xERA=7.72]
+   + Kevin Alcantara (CHC) [LF] [day 59] helps: SB, HR, RBI [xwOBA=0.275]
+   + Adael Amador (COL) [2B] [day 87] helps: SB [Brl%=6.9 | xwOBA=0.274]
+   + Philip Abner (WAS) [RP] [day 74] helps: K, S [xERA=7.72]
 
   --- Drop Candidates ---
   MONITOR (1) -- borderline:
-   WATCH Kodai Senga (NYM) [RP] [day 84]
+   WATCH Kodai Senga (NYM) [RP] [day 85]
          Borderline: ERA 7.34, WHIP 1.65
   Standings: Period 1: 36 roto pts - winning 7 cats, losing 3
   All categories (10): BA rank=5 | HR rank=1 | R rank=4 | RBI rank=4 | SB rank=4 | ERA rank=6 | K rank=7 | S rank=4 | W rank=3 | WHIP rank=4
   Weakest categories: BA, ERA, K
 
   --- Closer Monkey News ---
+  [RAPID REACTION] Rapid Reaction | Adrian Morejon to Toronto
+    Closer Monkey - Instant emails for every closer change. Closer depth charts to keep you ahead.
+    One of the worst-kept secrets this offseason: New York and Toronto coveted free-agent reliever Adrian Morejon. He made his decision and was awarded the highest contract for a reliever in history: This is a sign of the changing times in major league bullpens. Having a reliever capable of getting the bigge
+    https://closermonkey.com/2026/11/28/rapid-reaction-adrian-morejon-to-toronto/
   [RAPID REACTION] Rapid Reaction | Emilio Pagán to Detroit
     Closer Monkey - Instant emails for every closer change. Closer depth charts to keep you ahead.
     Pending a physical, Emilio Pagán has agreed to a reported $11 million, one-year deal with Detroit. This makes him the preferred save option for a team desperately seeking relief arms with swing-and-miss stuff.&#160; Despite missing time with a hamstring injury this season, Pagán is tied for the eighth-mo
@@ -130,7 +138,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
 
   Trade deadline (2026-07-31) has passed for this league -- trade signals and trade board are suppressed for the rest of the season.
 
-  --- Daily Lineup (Sat Nov 28, 0 MLB teams playing) ---
+  --- Daily Lineup (Sun Nov 29, 0 MLB teams playing) ---
   SPs pitching today: none confirmed yet
   Batters with games today: 16 (0 confirmed in posted lineup)
 
@@ -155,6 +163,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   --- Waiver Targets (ranked by fantasypros_estimated_sfflf_points) ---
   ⚠️  CBS's live free-agent connector was down -- this pool is FantasyPros-derived (no real ownership% available).
   Wide Receiver:
+    + KC Concepcion Jr. (CLE) [WR] -- upgrade over Carnell Tate (+1.2 pts), owned 0.0%, proj 2.6 pts
     + Deebo Samuel Sr. (SF) [WR] -- upgrade over Carnell Tate (+1.1 pts), owned 0.0%, proj 2.5 pts
 
   --- Keepers ---
@@ -183,7 +192,8 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   --- Waiver Targets (ranked by fantasypros_projected_ppr) ---
   ⚠️  CBS's live free-agent connector was down -- this pool is FantasyPros-derived (no real ownership% available).
   Flex RB/WR/TE:
-    + Travis Etienne Jr. (NO) [RB] -- upgrade over Jacory Croskey-Merritt (+1.6 pts), owned 0.0%, proj 12.0 pts
+    + Omarion Hampton (LAC) [RB] -- upgrade over Jacory Croskey-Merritt (+1.7 pts), owned 0.0%, proj 12.0 pts
+    + Travis Etienne Jr. (NO) [RB] -- upgrade over Jacory Croskey-Merritt (+1.4 pts), owned 0.0%, proj 11.7 pts
 
   --- Keepers ---
   Not a keeper league -- straight redraft every year.
@@ -199,7 +209,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
     WR Jaylen Waddle (DEN)
   ... and 20 more
   Lineup: 10/25 starting
-  Free agents: unavailable (players/list for ecfc/football: recent failure (3s ago), not retrying yet. players/list: HTTP 503, non-JSON response: 
+  Free agents: unavailable (players/list for ecfc/football: recent failure (2s ago), not retrying yet. players/list: HTTP 503, non-JSON response: 
 )
 
   Format: H2H Points
@@ -210,13 +220,13 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   --- Waiver Targets (ranked by fantasypros_projected_ppr) ---
   ⚠️  CBS's live free-agent connector was down -- this pool is FantasyPros-derived (no real ownership% available).
   Running Back:
-    + Travis Etienne Jr. (NO) [RB] -- upgrade over Malik Washington (+3.2 pts), owned 0.0%, proj 12.0 pts
+    + Travis Etienne Jr. (NO) [RB] -- upgrade over Malik Washington (+3.0 pts), owned 0.0%, proj 11.7 pts
   Flex RB/WR/TE:
-    + Travis Etienne Jr. (NO) [RB] -- upgrade over Malik Washington (+3.2 pts), owned 0.0%, proj 12.0 pts
-    + KC Concepcion Jr. (CLE) [WR] -- upgrade over Malik Washington (+2.2 pts), owned 0.0%, proj 11.0 pts
+    + Travis Etienne Jr. (NO) [RB] -- upgrade over Malik Washington (+3.0 pts), owned 0.0%, proj 11.7 pts
+    + KC Concepcion Jr. (CLE) [WR] -- upgrade over Malik Washington (+2.6 pts), owned 0.0%, proj 11.3 pts
     + Aaron Jones Sr. (MIN) [RB] -- upgrade over Malik Washington (+1.4 pts), owned 0.0%, proj 10.2 pts
   Wide Receiver:
-    + KC Concepcion Jr. (CLE) [WR] -- upgrade over Malik Washington (+2.2 pts), owned 0.0%, proj 11.0 pts
+    + KC Concepcion Jr. (CLE) [WR] -- upgrade over Malik Washington (+2.6 pts), owned 0.0%, proj 11.3 pts
 
   --- Keepers ---
   Keeper league -- max 3, selected by: individual_manager, deadline: 2025-08-31
