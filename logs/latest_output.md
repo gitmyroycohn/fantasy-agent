@@ -1,5 +1,5 @@
 ================================================
-  FANTASY AGENT  --  Sun Dec 6, 2026  3:00 PM ET
+  FANTASY AGENT  --  Mon Dec 7, 2026  8:26 PM ET
 ================================================
 
 
@@ -64,11 +64,11 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   All categories (12): H L (2.0-6.0) | HR W (1.0-0.0) | OPS L (0.2059-0.7418) | R W (2.0-0.0) | RBI T (2.0-2.0) | SB T (0.0-0.0) | ERA T (0.0-0.0) | INNdGS T (0.0-0.0) | K W (1.0-0.0) | S W (1.0-0.0) | W T (0.0-0.0) | WHIP T (0.0-0.0)
   Priority categories (losing, easiest first): OPS, H
   Streaming SP (Submit adds before Monday scoring period lock.):
-   + Jackson Jobe (DET) [2-START] [day 81] score=10.67 *** 2-START PERIOD *** | ERA 3.91, K/9 9.98, WHIP 1.17 | helps: ERA, W, WHIP
-   + Peter Lambert (HOU) [2-START] [day 19] score=10.48 *** 2-START PERIOD *** | ERA 3.82, K/9 8.9, WHIP 1.25 | helps: ERA, W, WHIP
-   + Tyler Glasnow (LAD) [day 67] score=4.17 ERA 3.53, K/9 11.92, WHIP 0.95 | helps: ERA, W, WHIP
-   + Anthony Molina (SF) [2-START] [day 19] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
-   + Brandon Pfaadt (ARI) [2-START] [day 18] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
+   + Jackson Jobe (DET) [2-START] [day 82] score=10.67 *** 2-START PERIOD *** | ERA 3.91, K/9 9.98, WHIP 1.17 | helps: ERA, W, WHIP
+   + Peter Lambert (HOU) [2-START] [day 20] score=10.48 *** 2-START PERIOD *** | ERA 3.82, K/9 8.9, WHIP 1.25 | helps: ERA, W, WHIP
+   + Tyler Glasnow (LAD) [day 68] score=4.17 ERA 3.53, K/9 11.92, WHIP 0.95 | helps: ERA, W, WHIP
+   + Anthony Molina (SF) [2-START] [day 20] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
+   + Brandon Pfaadt (ARI) [2-START] [day 19] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
 
   --- Closer Monkey News ---
   [RAPID REACTION] Rapid Reaction | Kenley Jansen to San Franciso
@@ -90,7 +90,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
 
   Trade deadline (2026-08-03) has passed for this league -- trade signals and trade board are suppressed for the rest of the season.
 
-  --- Daily Lineup (Sun Dec 6, 0 MLB teams playing) ---
+  --- Daily Lineup (Mon Dec 7, 0 MLB teams playing) ---
   SPs starting today: none confirmed yet
   Batters with games today: 22 (0 confirmed in posted lineup, 22 expected -- lineup not posted yet)
 
@@ -116,13 +116,13 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   ⚠ CHURN GUARD: 6 moves recommended -- showing top 3 per section. Prioritize ruthlessly; avoid making all moves at once.
   !! Shota Imanaga is on an AL team (TEX) and is INELIGIBLE for Casey Stengel.
   Waiver adds (5 suggestions) (top 3 shown -- 2 more suppressed):
-   + Kevin Alcantara (CHC) [LF] [day 65] helps: SB, HR, RBI [xwOBA=0.275]
-   + Adael Amador (COL) [2B] [day 93] helps: SB [Brl%=6.9 | xwOBA=0.274]
-   + Bryan Abreu (SD) [RP] [day 5] helps: K, S [CM: 1st-in-line | Linear] [xERA=4.12]
+   + Kevin Alcantara (CHC) [LF] [day 66] helps: SB, HR, RBI [xwOBA=0.275]
+   + Adael Amador (COL) [2B] [day 94] helps: SB [Brl%=6.9 | xwOBA=0.274]
+   + Bryan Abreu (SD) [RP] [day 6] helps: K, S [CM: 1st-in-line | Linear] [xERA=4.12]
 
   --- Drop Candidates ---
   MONITOR (1) -- borderline:
-   WATCH Kodai Senga (NYM) [RP] [day 91]
+   WATCH Kodai Senga (NYM) [RP] [day 92]
          Borderline: ERA 7.34, WHIP 1.65 => consider Bryan Abreu
   Standings: Period 1: 36 roto pts - winning 7 cats, losing 3
   All categories (10): BA rank=5 | HR rank=1 | R rank=4 | RBI rank=4 | SB rank=4 | ERA rank=6 | K rank=7 | S rank=4 | W rank=3 | WHIP rank=4
@@ -148,7 +148,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
 
   Trade deadline (2026-07-31) has passed for this league -- trade signals and trade board are suppressed for the rest of the season.
 
-  --- Daily Lineup (Sun Dec 6, 0 MLB teams playing) ---
+  --- Daily Lineup (Mon Dec 7, 0 MLB teams playing) ---
   SPs pitching today: none confirmed yet
   Batters with games today: 16 (0 confirmed in posted lineup)
 
@@ -163,7 +163,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   RB-WR Jacory Croskey-Merritt (WAS)
   ... and 22 more
   Lineup: 9/27 starting
-  Free agents: unavailable (players/list for sfflf/football: recent failure (2s ago), not retrying yet. players/list: HTTP 503, non-JSON response: 
+  Free agents: unavailable (players/list for sfflf/football: recent failure (3s ago), not retrying yet. players/list: HTTP 503, non-JSON response: 
 )
 
   Format: H2H Points
@@ -180,7 +180,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   Keeper league -- max 2, selected by: commissioner, deadline: ?
   Max 2 keepers, any position, no cost mechanic -- confirmed by Christopher directly (CBS's public rules page doesn't publish this; he isn't f_league's commissioner). Selection deadline isn't visible to him -- ask the commissioner if that date matters for planning.
   Recommended keeps (via fantasypros_ecr): Parker Washington, Bhayshul Tuten
-  Other eligible: Trey McBride, Carnell Tate, Rome Odunze, Jakobi Meyers, Jalen Coker, Davante Adams, Saquon Barkley, Jordan Addison, Jacoby Brissett, Jacory Croskey-Merritt, Dallas Goedert, Sam Darnold, Jeremiyah Love, Devin Singletary, Sam Roush, Chris Boswell, Tyrone Tracy Jr., Alvin Kamara, Josh Cameron, Drake Maye, Tyler Loop, Buccaneers, Ameer Abdullah, Steelers, Deebo Samuel
+  Other eligible: Carnell Tate, Trey McBride, Rome Odunze, Davante Adams, Jakobi Meyers, Jalen Coker, Saquon Barkley, Jordan Addison, Jacoby Brissett, Jacory Croskey-Merritt, Dallas Goedert, Sam Darnold, Jeremiyah Love, Josh Cameron, Sam Roush, Tyrone Tracy Jr., Devin Singletary, Alvin Kamara, Chris Boswell, Drake Maye, Tyler Loop, Buccaneers, Ameer Abdullah, Steelers, Deebo Samuel
 
   DRY_RUN=True -- no submissions made.
 
@@ -193,7 +193,7 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   RB-WR-TE Jakobi Meyers (JAC)
   ... and 10 more
   Lineup: 9/15 starting
-  Free agents: unavailable (players/list for hcfl05/football: recent failure (3s ago), not retrying yet. players/list: HTTP 503, non-JSON response: 
+  Free agents: unavailable (players/list for hcfl05/football: recent failure (2s ago), not retrying yet. players/list: HTTP 503, non-JSON response: 
 )
 
   Format: H2H Points
@@ -234,20 +234,20 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   Flex RB/WR/TE:
     + Travis Etienne Jr. (NO) [RB] -- upgrade over Marvin Harrison Jr. (+5.1 pts), owned 0.0%, proj 11.5 pts
     + Aaron Jones Sr. (MIN) [RB] -- upgrade over Marvin Harrison Jr. (+4.2 pts), owned 0.0%, proj 10.6 pts
-    + Chig Okonkwo (WAS) [TE] -- upgrade over Marvin Harrison Jr. (+3.7 pts), owned 0.0%, proj 10.1 pts
-    + KC Concepcion Jr. (CLE) [WR] -- upgrade over Marvin Harrison Jr. (+3.6 pts), owned 0.0%, proj 9.9 pts
-    + Kyle Pitts Sr. (ATL) [TE] -- upgrade over Marvin Harrison Jr. (+2.5 pts), owned 0.0%, proj 8.9 pts
+    + Chig Okonkwo (WAS) [TE] -- upgrade over Marvin Harrison Jr. (+3.8 pts), owned 0.0%, proj 10.2 pts
+    + KC Concepcion Jr. (CLE) [WR] -- upgrade over Marvin Harrison Jr. (+3.5 pts), owned 0.0%, proj 9.9 pts
+    + Kyle Pitts Sr. (ATL) [TE] -- upgrade over Marvin Harrison Jr. (+2.6 pts), owned 0.0%, proj 9.0 pts
   Tight End:
-    + Chig Okonkwo (WAS) [TE] -- upgrade over Marvin Harrison Jr. (+3.7 pts), owned 0.0%, proj 10.1 pts
-    + Kyle Pitts Sr. (ATL) [TE] -- upgrade over Marvin Harrison Jr. (+2.5 pts), owned 0.0%, proj 8.9 pts
-    + AJ Barner (SEA) [TE] -- upgrade over Marvin Harrison Jr. (+1.7 pts), owned 0.0%, proj 8.1 pts
+    + Chig Okonkwo (WAS) [TE] -- upgrade over Marvin Harrison Jr. (+3.8 pts), owned 0.0%, proj 10.2 pts
+    + Kyle Pitts Sr. (ATL) [TE] -- upgrade over Marvin Harrison Jr. (+2.6 pts), owned 0.0%, proj 9.0 pts
+    + AJ Barner (SEA) [TE] -- upgrade over Marvin Harrison Jr. (+1.6 pts), owned 0.0%, proj 8.0 pts
     + Tyler Higbee (LAR) [TE] -- upgrade over Marvin Harrison Jr. (+1.6 pts), owned 0.0%, proj 8.0 pts
 
   --- Keepers ---
   Keeper league -- max 3, selected by: individual_manager, deadline: 2025-08-31
   Confirmed live via commissioner settings 2026-08-01. Deadline is still last season's date -- flag to the commissioner (Christopher) to update it before keepers can be processed correctly this season. Cost mechanic: every player carries a 3-fantasy-season contract starting on acquisition; it survives fantasy-league and real-life trades alike (follows the player, not the roster spot); after season 3 the contract expires and that player cannot be kept -- he re-enters next season's draft pool (house rule confirmed by Christopher 2026-08-13). Contract check applied for season 2026: no expired contracts found.
   Recommended keeps (via fantasypros_ecr): Justin Jefferson, Bhayshul Tuten, Jaylen Waddle
-  Other eligible: Saquon Barkley, Tank Dell, Bo Nix, Dallas Goedert, Marvin Harrison Jr., Romeo Doubs, Greg Dulcich, Dylan Sampson, Will Shipley, Darnell Washington, Tyler Shough, Alvin Kamara, Jonathon Brooks, Brian Robinson Jr., Mason Rudolph, Cameron Dicker, Josh Cameron, Ameer Abdullah, 49ers, Michael Pittman, Chad Ryland, Jets, Jadarian Price, Michael Wilson, Jayden Reed
+  Other eligible: Saquon Barkley, Tank Dell, Bo Nix, Marvin Harrison Jr., Dallas Goedert, Romeo Doubs, Dylan Sampson, Greg Dulcich, Will Shipley, Josh Cameron, Darnell Washington, Alvin Kamara, Jonathon Brooks, Brian Robinson Jr., Cameron Dicker, Mason Rudolph, Tyler Shough, Ameer Abdullah, 49ers, Michael Pittman, Chad Ryland, Jets, Jadarian Price, Michael Wilson, Jayden Reed
 
   DRY_RUN=True -- no submissions made.
 

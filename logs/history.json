@@ -1,52 +1,16 @@
 {
   "hemp": {
-    "waiver_adds": {
-      "Travis Adams": {
-        "first": "2026-09-27",
-        "last": "2026-11-16",
-        "n": 50
-      },
-      "Willy Adames": {
-        "first": "2026-09-29",
-        "last": "2026-11-16",
-        "n": 48
-      },
-      "Garrett Acton": {
-        "first": "2026-09-29",
-        "last": "2026-11-16",
-        "n": 48
-      },
-      "Kevin Alcantara": {
-        "first": "2026-10-01",
-        "last": "2026-11-16",
-        "n": 46
-      },
-      "Franco Aleman": {
-        "first": "2026-10-28",
-        "last": "2026-11-16",
-        "n": 20
-      }
-    },
+    "waiver_adds": {},
     "streaming_sp": {
-      "Didier Fuentes": {
-        "first": "2026-08-17",
-        "last": "2026-11-16",
-        "n": 86
-      },
       "Jackson Jobe": {
         "first": "2026-09-14",
-        "last": "2026-12-06",
-        "n": 81
+        "last": "2026-12-08",
+        "n": 82
       },
       "Tyler Glasnow": {
         "first": "2026-09-29",
-        "last": "2026-12-06",
-        "n": 67
-      },
-      "Ben Brown": {
-        "first": "2026-11-03",
-        "last": "2026-11-16",
-        "n": 14
+        "last": "2026-12-08",
+        "n": 68
       },
       "Jared Jones": {
         "first": "2026-11-03",
@@ -55,18 +19,18 @@
       },
       "Anthony Molina": {
         "first": "2026-11-17",
-        "last": "2026-12-06",
-        "n": 19
+        "last": "2026-12-08",
+        "n": 20
       },
       "Peter Lambert": {
         "first": "2026-11-17",
-        "last": "2026-12-06",
-        "n": 19
+        "last": "2026-12-08",
+        "n": 20
       },
       "Brandon Pfaadt": {
         "first": "2026-11-18",
-        "last": "2026-12-06",
-        "n": 18
+        "last": "2026-12-08",
+        "n": 19
       }
     },
     "drop_candidates": {},
@@ -76,8 +40,8 @@
     "waiver_adds": {
       "Adael Amador": {
         "first": "2026-08-16",
-        "last": "2026-12-06",
-        "n": 93
+        "last": "2026-12-08",
+        "n": 94
       },
       "Philip Abner": {
         "first": "2026-09-08",
@@ -86,18 +50,13 @@
       },
       "Maximo Acosta": {
         "first": "2026-09-29",
-        "last": "2026-12-06",
-        "n": 67
+        "last": "2026-12-08",
+        "n": 68
       },
       "Kevin Alcantara": {
         "first": "2026-10-01",
-        "last": "2026-12-06",
-        "n": 65
-      },
-      "Logan Allen": {
-        "first": "2026-11-03",
-        "last": "2026-11-16",
-        "n": 14
+        "last": "2026-12-08",
+        "n": 66
       },
       "Julian Aguiar": {
         "first": "2026-11-17",
@@ -106,21 +65,21 @@
       },
       "Luke Adams": {
         "first": "2026-11-18",
-        "last": "2026-12-06",
-        "n": 18
+        "last": "2026-12-08",
+        "n": 19
       },
       "Bryan Abreu": {
         "first": "2026-12-02",
-        "last": "2026-12-06",
-        "n": 5
+        "last": "2026-12-08",
+        "n": 6
       }
     },
     "streaming_sp": {},
     "drop_candidates": {
       "Kodai Senga": {
         "first": "2026-09-04",
-        "last": "2026-12-06",
-        "n": 91,
+        "last": "2026-12-08",
+        "n": 92,
         "sev": "monitor"
       }
     },
