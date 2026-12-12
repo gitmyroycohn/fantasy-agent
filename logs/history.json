@@ -4,28 +4,28 @@
     "streaming_sp": {
       "Jackson Jobe": {
         "first": "2026-09-14",
-        "last": "2026-12-11",
-        "n": 84
+        "last": "2026-12-12",
+        "n": 85
       },
       "Tyler Glasnow": {
         "first": "2026-09-29",
-        "last": "2026-12-11",
-        "n": 70
+        "last": "2026-12-12",
+        "n": 71
       },
       "Anthony Molina": {
         "first": "2026-11-17",
-        "last": "2026-12-11",
-        "n": 22
+        "last": "2026-12-12",
+        "n": 23
       },
       "Peter Lambert": {
         "first": "2026-11-17",
-        "last": "2026-12-11",
-        "n": 22
+        "last": "2026-12-12",
+        "n": 23
       },
       "Brandon Pfaadt": {
         "first": "2026-11-18",
-        "last": "2026-12-11",
-        "n": 21
+        "last": "2026-12-12",
+        "n": 22
       }
     },
     "drop_candidates": {},
@@ -35,8 +35,8 @@
     "waiver_adds": {
       "Adael Amador": {
         "first": "2026-08-16",
-        "last": "2026-12-11",
-        "n": 96
+        "last": "2026-12-12",
+        "n": 97
       },
       "Philip Abner": {
         "first": "2026-09-08",
@@ -50,8 +50,8 @@
       },
       "Kevin Alcantara": {
         "first": "2026-10-01",
-        "last": "2026-12-11",
-        "n": 68
+        "last": "2026-12-12",
+        "n": 69
       },
       "Luke Adams": {
         "first": "2026-11-18",
@@ -60,16 +60,26 @@
       },
       "Bryan Abreu": {
         "first": "2026-12-02",
-        "last": "2026-12-11",
-        "n": 8
+        "last": "2026-12-12",
+        "n": 9
+      },
+      "Logan Allen": {
+        "first": "2026-12-12",
+        "last": "2026-12-12",
+        "n": 1
+      },
+      "Zach Agnos": {
+        "first": "2026-12-12",
+        "last": "2026-12-12",
+        "n": 1
       }
     },
     "streaming_sp": {},
     "drop_candidates": {
       "Kodai Senga": {
         "first": "2026-09-04",
-        "last": "2026-12-11",
-        "n": 94,
+        "last": "2026-12-12",
+        "n": 95,
         "sev": "monitor"
       }
     },
