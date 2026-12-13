@@ -1,9 +1,6 @@
 ================================================
-  FANTASY AGENT  --  Sat Dec 12, 2026  12:12 AM ET
+  FANTASY AGENT  --  Sat Dec 12, 2026  10:58 PM ET
 ================================================
-
-![Group at sports luncheon given by Grover A. Whalen, president of the New York World's Fair 1939 ](https://www.loc.gov/resource/ppmsca.08404/full/pct:25/0/default.jpg)
-*Group at sports luncheon given by Grover A. Whalen, president of the New York World's Fair 1939  (1937-01-01) — Library of Congress*
 
 
 [ PINS & PILLS  |  H2H Categories ]
@@ -30,7 +27,6 @@
 
 [ EAST COAST FANTASY FOOTBALL LEAGUE  |  H2H Points ]
   !! Roster ILLEGAL: You have 16 reserve players. You must have at most 9. (+1 more)
-  Top Add  : Elic Ayomanor (TEN) [WR]
   Keepers  : Justin Jefferson, Bhayshul Tuten, Jaylen Waddle
 
 ================================================
@@ -63,11 +59,11 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   All categories (12): H L (2.0-6.0) | HR W (1.0-0.0) | OPS L (0.2059-0.7418) | R W (2.0-0.0) | RBI T (2.0-2.0) | SB T (0.0-0.0) | ERA T (0.0-0.0) | INNdGS T (0.0-0.0) | K W (1.0-0.0) | S W (1.0-0.0) | W T (0.0-0.0) | WHIP T (0.0-0.0)
   Priority categories (losing, easiest first): OPS, H
   Streaming SP (Submit adds before Monday scoring period lock.):
-   + Jackson Jobe (DET) [2-START] [day 85] score=10.67 *** 2-START PERIOD *** | ERA 3.91, K/9 9.98, WHIP 1.17 | helps: ERA, W, WHIP
-   + Peter Lambert (HOU) [2-START] [day 23] score=10.48 *** 2-START PERIOD *** | ERA 3.82, K/9 8.9, WHIP 1.25 | helps: ERA, W, WHIP
-   + Tyler Glasnow (LAD) [day 71] score=4.17 ERA 3.53, K/9 11.92, WHIP 0.95 | helps: ERA, W, WHIP
-   + Anthony Molina (SF) [2-START] [day 23] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
-   + Brandon Pfaadt (ARI) [2-START] [day 22] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
+   + Jackson Jobe (DET) [2-START] [day 86] score=10.67 *** 2-START PERIOD *** | ERA 3.91, K/9 9.98, WHIP 1.17 | helps: ERA, W, WHIP
+   + Peter Lambert (HOU) [2-START] [day 24] score=10.48 *** 2-START PERIOD *** | ERA 3.82, K/9 8.9, WHIP 1.25 | helps: ERA, W, WHIP
+   + Tyler Glasnow (LAD) [day 72] score=4.17 ERA 3.53, K/9 11.92, WHIP 0.95 | helps: ERA, W, WHIP
+   + Anthony Molina (SF) [2-START] [day 24] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
+   + Brandon Pfaadt (ARI) [2-START] [day 23] score=4.0 *** 2-START PERIOD *** | helps: ERA, W, WHIP
 
   --- Closer Monkey News ---
   [RAPID REACTION] Rapid Reaction | Kenley Jansen to San Franciso
@@ -115,13 +111,13 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   ⚠ CHURN GUARD: 6 moves recommended -- showing top 3 per section. Prioritize ruthlessly; avoid making all moves at once.
   !! Shota Imanaga is on an AL team (TEX) and is INELIGIBLE for Casey Stengel.
   Waiver adds (5 suggestions) (top 3 shown -- 2 more suppressed):
-   + Bryan Abreu (SD) [RP] [day 9] helps: K, S [CM: 1st-in-line | Linear] [xERA=4.12]
-   + Logan Allen (ARI) [RP] [NEW] helps: K, S [xERA=4.21]
-   + Adael Amador (COL) [2B] [day 97] helps: SB [Brl%=6.9 | xwOBA=0.274]
+   + Bryan Abreu (SD) [RP] [day 10] helps: K, S [CM: 1st-in-line | Linear] [xERA=4.12]
+   + Logan Allen (ARI) [RP] [day 2] helps: K, S [xERA=4.21]
+   + Adael Amador (COL) [2B] [day 98] helps: SB [Brl%=6.9 | xwOBA=0.274]
 
   --- Drop Candidates ---
   MONITOR (1) -- borderline:
-   WATCH Kodai Senga (NYM) [RP] [day 95]
+   WATCH Kodai Senga (NYM) [RP] [day 96]
          Borderline: ERA 7.34, WHIP 1.65 => consider Bryan Abreu
   Standings: Period 1: 36 roto pts - winning 7 cats, losing 3
   All categories (10): BA rank=5 | HR rank=1 | R rank=4 | RBI rank=4 | SB rank=4 | ERA rank=6 | K rank=7 | S rank=4 | W rank=3 | WHIP rank=4
@@ -192,11 +188,10 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
 
   --- Waiver Targets (ranked by fantasypros_projected_ppr) ---
   Tight End:
-    + Mark Andrews (BAL) [TE] -- upgrade over Trey McBride (+7.0 pts), owned 0.0%, proj 7.0 pts
+    + Mark Andrews (BAL) [TE] -- upgrade over Trey McBride (+7.3 pts), owned 0.0%, proj 7.3 pts
     + Daniel Bellinger (TEN) [TE] -- upgrade over Trey McBride (+3.4 pts), owned 0.0%, proj 3.4 pts
     + Gavin Bartholomew (MIN) [TE] -- upgrade over Trey McBride (+2.2 pts), owned 0.0%, proj 2.2 pts
-    + Nate Adkins (DEN) [TE] -- upgrade over Trey McBride (+2.1 pts), owned 0.0%, proj 2.1 pts
-    + John Bates (WAS) [TE] -- upgrade over Trey McBride (+1.1 pts), owned 0.0%, proj 1.1 pts
+    + Nate Adkins (DEN) [TE] -- upgrade over Trey McBride (+2.0 pts), owned 0.0%, proj 2.0 pts
 
   --- Keepers ---
   Not a keeper league -- straight redraft every year.
@@ -212,18 +207,12 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
     WR Jaylen Waddle (DEN)
   ... and 21 more
   Lineup: 10/26 starting
-  Free agents visible: 4697
+  Free agents visible: 4698
 
   Format: H2H Points
   Roster: ILLEGAL (10/10 starters filled)
     !! You have 16 reserve players. You must have at most 9.
     !! You have 26 total players. Between 0 and 19 are allowed.
-
-  --- Waiver Targets (ranked by fantasypros_projected_ppr) ---
-  Wide Receiver:
-    + Elic Ayomanor (TEN) [WR] -- upgrade over Josh Cameron (+1.6 pts), owned 0.0%, proj 8.1 pts
-  Tight End:
-    + AJ Barner (SEA) [TE] -- upgrade over Greg Dulcich (+1.3 pts), owned 0.0%, proj 7.5 pts
 
   --- Keepers ---
   Keeper league -- max 3, selected by: individual_manager, deadline: 2025-08-31
