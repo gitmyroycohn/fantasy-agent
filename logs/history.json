@@ -4,28 +4,28 @@
     "streaming_sp": {
       "Jackson Jobe": {
         "first": "2026-09-14",
-        "last": "2026-12-14",
-        "n": 87
+        "last": "2026-12-15",
+        "n": 88
       },
       "Tyler Glasnow": {
         "first": "2026-09-29",
-        "last": "2026-12-14",
-        "n": 73
+        "last": "2026-12-15",
+        "n": 74
       },
       "Anthony Molina": {
         "first": "2026-11-17",
-        "last": "2026-12-14",
-        "n": 25
+        "last": "2026-12-15",
+        "n": 26
       },
       "Peter Lambert": {
         "first": "2026-11-17",
-        "last": "2026-12-14",
-        "n": 25
+        "last": "2026-12-15",
+        "n": 26
       },
       "Brandon Pfaadt": {
         "first": "2026-11-18",
-        "last": "2026-12-14",
-        "n": 24
+        "last": "2026-12-15",
+        "n": 25
       }
     },
     "drop_candidates": {},
@@ -35,8 +35,8 @@
     "waiver_adds": {
       "Adael Amador": {
         "first": "2026-08-16",
-        "last": "2026-12-14",
-        "n": 99
+        "last": "2026-12-15",
+        "n": 100
       },
       "Philip Abner": {
         "first": "2026-09-08",
@@ -50,8 +50,8 @@
       },
       "Kevin Alcantara": {
         "first": "2026-10-01",
-        "last": "2026-12-14",
-        "n": 71
+        "last": "2026-12-15",
+        "n": 72
       },
       "Luke Adams": {
         "first": "2026-11-18",
@@ -60,26 +60,26 @@
       },
       "Bryan Abreu": {
         "first": "2026-12-02",
-        "last": "2026-12-14",
-        "n": 11
+        "last": "2026-12-15",
+        "n": 12
       },
       "Logan Allen": {
         "first": "2026-12-12",
-        "last": "2026-12-14",
-        "n": 3
+        "last": "2026-12-15",
+        "n": 4
       },
       "Zach Agnos": {
         "first": "2026-12-12",
-        "last": "2026-12-14",
-        "n": 3
+        "last": "2026-12-15",
+        "n": 4
       }
     },
     "streaming_sp": {},
     "drop_candidates": {
       "Kodai Senga": {
         "first": "2026-09-04",
-        "last": "2026-12-14",
-        "n": 97,
+        "last": "2026-12-15",
+        "n": 98,
         "sev": "monitor"
       }
     },
