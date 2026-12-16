@@ -1,9 +1,6 @@
 ================================================
-  FANTASY AGENT  --  Wed Dec 16, 2026  12:37 AM ET
+  FANTASY AGENT  --  Wed Dec 16, 2026  3:50 PM ET
 ================================================
-
-![[Babe Ruth, at opening of Yankee Stadium (baseball)]](https://www.loc.gov/resource/ggbain.35768/full/pct:25/0/default.jpg)
-*[Babe Ruth, at opening of Yankee Stadium (baseball)] (1923-01-01) — Library of Congress*
 
 
 [ PINS & PILLS  |  H2H Categories ]
@@ -26,6 +23,7 @@
 
 [ HARD CHARGERS FANTASY LEAGUE  |  H2H Points ]
   Roster   : legal
+  Top Add  : AJ Barner (SEA) [TE]
 
 [ EAST COAST FANTASY FOOTBALL LEAGUE  |  H2H Points ]
   !! Roster ILLEGAL: You have 16 reserve players. You must have at most 9. (+1 more)
@@ -171,14 +169,14 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   Keeper league -- max 2, selected by: commissioner, deadline: ?
   Max 2 keepers, any position, no cost mechanic -- confirmed by Christopher directly (CBS's public rules page doesn't publish this; he isn't f_league's commissioner). Selection deadline isn't visible to him -- ask the commissioner if that date matters for planning.
   Recommended keeps (via fantasypros_ecr): Carnell Tate, Bhayshul Tuten
-  Other eligible: Parker Washington, Rome Odunze, Trey McBride, Jakobi Meyers, Jalen Coker, Davante Adams, Jordan Addison, Jeremiyah Love, Saquon Barkley, Jacory Croskey-Merritt, Jacoby Brissett, Sam Darnold, Dallas Goedert, Tyrone Tracy Jr., Chris Boswell, Alvin Kamara, Devin Singletary, Drake Maye, Ameer Abdullah, Tyler Loop, Buccaneers, Deebo Samuel, Steelers
+  Other eligible: Parker Washington, Rome Odunze, Trey McBride, Jakobi Meyers, Jalen Coker, Davante Adams, Jordan Addison, Jeremiyah Love, Saquon Barkley, Jacory Croskey-Merritt, Jacoby Brissett, Sam Darnold, Dallas Goedert, Tyrone Tracy Jr., Chris Boswell, Alvin Kamara, Devin Singletary, Drake Maye, Tyler Loop, Ameer Abdullah, Buccaneers, Deebo Samuel, Steelers
 
   DRY_RUN=True -- no submissions made.
 
 === Hard Chargers Fantasy League (football) ===
   Roster: 15 players
     QB Dak Prescott (DAL)
-    RB Bucky Irving (TB)
+    RB Blake Corum (LAR)
     WR Tetairoa McMillan (CAR)
     TE Trey McBride (ARI)
   RB-WR-TE Jakobi Meyers (JAC)
@@ -188,6 +186,13 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
 
   Format: H2H Points
   Roster: legal (9/9 starters filled)
+
+  --- Waiver Targets (ranked by fantasypros_projected_ppr) ---
+  Flex RB/WR/TE:
+    + AJ Barner (SEA) [TE] -- upgrade over Bucky Irving (+2.7 pts), owned 0.0%, proj 7.4 pts
+    + Tutu Atwell (LAR) [WR] -- upgrade over Bucky Irving (+1.6 pts), owned 0.0%, proj 6.3 pts
+    + Chris Bell (MIA) [WR] -- upgrade over Bucky Irving (+1.2 pts), owned 0.0%, proj 6.0 pts
+    + Rashod Bateman (BAL) [WR] -- upgrade over Bucky Irving (+1.2 pts), owned 0.0%, proj 5.9 pts
 
   --- Keepers ---
   Not a keeper league -- straight redraft every year.
@@ -213,14 +218,12 @@ CBS Fantasy Agent -- run=daily, league=all, sport=all, dry_run=True
   --- Waiver Targets (ranked by fantasypros_projected_ppr) ---
   Tight End:
     + AJ Barner (SEA) [TE] -- upgrade over Darnell Washington (+1.8 pts), owned 0.0%, proj 7.4 pts
-  Wide Receiver:
-    + Brandon Aiyuk (WAS) [WR] -- upgrade over Josh Cameron (+1.0 pts), owned 0.0%, proj 6.8 pts
 
   --- Keepers ---
   Keeper league -- max 3, selected by: individual_manager, deadline: 2025-08-31
   Confirmed live via commissioner settings 2026-08-01. Deadline is still last season's date -- flag to the commissioner (Christopher) to update it before keepers can be processed correctly this season. Cost mechanic: every player carries a 3-fantasy-season contract starting on acquisition; it survives fantasy-league and real-life trades alike (follows the player, not the roster spot); after season 3 the contract expires and that player cannot be kept -- he re-enters next season's draft pool (house rule confirmed by Christopher 2026-08-13). Contract check applied for season 2026: no expired contracts found.
   Recommended keeps (via fantasypros_ecr): Justin Jefferson, Bhayshul Tuten, Jaylen Waddle
-  Other eligible: Saquon Barkley, Tank Dell, Bo Nix, Romeo Doubs, Marvin Harrison Jr., Greg Dulcich, Dylan Sampson, Josh Cameron, Dallas Goedert, Jonathon Brooks, Darnell Washington, Will Shipley, Cameron Dicker, Mason Rudolph, Brian Robinson Jr., Ameer Abdullah, Tyler Shough, 49ers, Chad Ryland, Jets, Jadarian Price, Michael Wilson, Jayden Reed
+  Other eligible: Saquon Barkley, Tank Dell, Bo Nix, Romeo Doubs, Marvin Harrison Jr., Greg Dulcich, Dylan Sampson, Josh Cameron, Dallas Goedert, Jonathon Brooks, Darnell Washington, Will Shipley, Cameron Dicker, Mason Rudolph, Brian Robinson Jr., Ameer Abdullah, Tyler Shough, Chad Ryland, 49ers, Jets, Jadarian Price, Michael Wilson, Jayden Reed
 
   DRY_RUN=True -- no submissions made.
 
