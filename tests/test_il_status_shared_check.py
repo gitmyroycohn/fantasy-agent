@@ -62,7 +62,7 @@ def test_team_alias_forms_still_match():
     # response shape -- canonical_team() must reconcile both.
     roster = [_slot("Fernando Tatis Jr.", "SD")]
     active_il = {
-        "fernandotatisjr": {"name": "Fernando Tatis Jr.", "team": "SDP",
+        "fernandotatis": {"name": "Fernando Tatis Jr.", "team": "SDP",
                             "il_type": "10-Day IL", "date": "2026-08-10"},
     }
     flagged = annotate_roster_injuries(roster, active_il)

@@ -82,10 +82,11 @@ from sports.football.roster_rules import open_slots
 from sports.football.waivers import rank_waiver_recommendations, UPGRADE_MIN_POINT_EDGE
 from data.models import Team
 from mlb.clock import now_et, today_et
+from mlb.teams import canonical_team
 from agent.football_matchups import get_matchup_result as _get_matchup_result
 from agent.football_injuries import get_injury_report as _get_injury_report
 from agent.main import load_leagues as _load_league_config
-from config.season import baseball_in_season, OFFSEASON_NOTE
+from config.season import baseball_in_season, periods_warning, OFFSEASON_NOTE
 from agent.football_start_sit import football_start_sit as _football_start_sit
 from sleeper.client import get_state as _sleeper_state, SleeperUnavailable as _SleeperUnavailable
 
@@ -1298,7 +1299,7 @@ def hitting_matchups(
                 wx = game_weather.get(ht, {})
                 # Batter on home team faces the AWAY starter
                 if ht:
-                    team_to_matchup[ht] = {
+                    team_to_matchup[canonical_team(ht)] = {
                         "opp_starter_hand": m.get("away_starter_hand"),
                         "opp_starter_name": m.get("away_starter_name"),
                         "home_team": ht,
@@ -1310,7 +1311,7 @@ def hitting_matchups(
                     }
                 # Batter on away team faces the HOME starter
                 if at:
-                    team_to_matchup[at] = {
+                    team_to_matchup[canonical_team(at)] = {
                         "opp_starter_hand": m.get("home_starter_hand"),
                         "opp_starter_name": m.get("home_starter_name"),
                         "home_team": ht,
@@ -1393,8 +1394,7 @@ def hitting_matchups(
                     on_il.append(f"{p.name} ({il_type})")
                     continue  # confirmed injured — never recommend START/SIT
 
-                cbs_team = (p.team or "").upper()
-                m = team_to_matchup.get(cbs_team)
+                m = team_to_matchup.get(canonical_team(p.team))
                 if m is None:
                     no_game.append(p.name)
                     continue
@@ -1488,7 +1488,7 @@ def hitting_matchups(
 
                 scored.append({
                     "name":         p.name,
-                    "team":         cbs_team,
+                    "team":         p.team,
                     "positions":    p.positions,
                     "slot":         rs.slot,
                     "score":        score,
@@ -1594,6 +1594,8 @@ def daily_decisions(league_id: str = "all") -> str:
             if not in_season and any(s == "baseball" for _, s in leagues):
                 print(OFFSEASON_NOTE)
                 leagues = [(c, s) for c, s in leagues if s != "baseball"]
+            elif any(s == "baseball" for _, s in leagues) and periods_warning():
+                print(periods_warning())
             for league_cfg, sport in leagues:
                 lid  = league_cfg["cbs_league_id"]
                 tid  = str(league_cfg["cbs_team_id"])

@@ -24,6 +24,7 @@ from functools import lru_cache
 import requests
 
 from mlb.clock import today_et
+from config.season import baseball_season
 from mlb.teams import norm_name
 
 logger = logging.getLogger(__name__)
@@ -36,13 +37,14 @@ TIMEOUT = 20
 # Public API
 # ---------------------------------------------------------------------------
 
-def fetch_batter_splits(season: int = 2026) -> dict[str, dict]:
+def fetch_batter_splits(season: int | None = None) -> dict[str, dict]:
     """
     Return L/R hitting splits for all batters.
 
     Returns {norm_name: {"vs_l": {...}, "vs_r": {...}}}
     Each split dict has: avg, ops, hr, pa, slg, obp
     """
+    season = season or baseball_season()
     vs_l = _fetch_sit_stats("vl", season)
     vs_r = _fetch_sit_stats("vr", season)
 
@@ -56,7 +58,7 @@ def fetch_batter_splits(season: int = 2026) -> dict[str, dict]:
     return result
 
 
-def fetch_recent_form(days: int = 14, season: int = 2026) -> dict[str, dict]:
+def fetch_recent_form(days: int = 14, season: int | None = None) -> dict[str, dict]:
     """
     Return hitting stats over the last N days for all batters.
 
@@ -64,10 +66,10 @@ def fetch_recent_form(days: int = 14, season: int = 2026) -> dict[str, dict]:
     """
     # today's date is part of the cache key so a long-lived process (the
     # Render MCP server) doesn't keep serving yesterday's window.
-    return _fetch_last_x_days(days, season, today_et().isoformat())
+    return _fetch_last_x_days(days, season or baseball_season(), today_et().isoformat())
 
 
-def enrich_with_splits(players: list, season: int = 2026) -> int:
+def enrich_with_splits(players: list, season: int | None = None) -> int:
     """
     Add L/R split stats and recent form to player.stats in-place.
 

@@ -28,12 +28,12 @@ import io
 import re
 import urllib.request
 import logging
-from datetime import date
+from config.season import baseball_season
 
 logger = logging.getLogger(__name__)
 
 _UA = "Mozilla/5.0 (compatible; FantasyAgent/1.0)"
-_YEAR = date.today().year
+_YEAR = baseball_season()
 
 _EXPECT_URL = (
     "https://baseballsavant.mlb.com/leaderboard/expected_statistics"

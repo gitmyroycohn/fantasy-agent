@@ -298,6 +298,11 @@ def todays_matchups(d: date = None) -> list[dict]:
     if d is None:
         d = _today_et()
     games = _fetch_today_games(d.isoformat())
+    # The schedule feed names the probable pitcher but not the throwing hand.
+    hands = _fetch_pitch_hands(tuple(sorted({
+        pid for g in games for side in ("home", "away")
+        if (pid := g.get("teams", {}).get(side, {}).get("probablePitcher", {}).get("id"))
+    })))
     result = []
     for game in games:
         teams = game.get("teams", {})
@@ -318,7 +323,8 @@ def todays_matchups(d: date = None) -> list[dict]:
             if not pitcher:
                 return None, None, None
             full = pitcher.get("fullName", "")
-            hand = pitcher.get("pitchHand", {}).get("code")  # "L" / "R" / "S"
+            hand = (pitcher.get("pitchHand", {}).get("code")  # "L" / "R" / "S"
+                    or hands.get(pitcher.get("id")))
             return (norm_name(full) if full else None), hand, (full or None)
 
         h_norm, h_hand, h_full = _starter_info(home_info)
@@ -339,6 +345,22 @@ def todays_matchups(d: date = None) -> list[dict]:
 
     logger.info("todays_matchups %s: %d games", d.isoformat(), len(result))
     return result
+
+
+def _fetch_pitch_hands(ids: tuple) -> dict[int, str]:
+    """Return {player_id: "L"/"R"/"S"} for the given MLB player IDs."""
+    if not ids:
+        return {}
+    try:
+        r = requests.get(f"{MLB_API}/people",
+                         params={"personIds": ",".join(map(str, ids))},
+                         timeout=TIMEOUT)
+        r.raise_for_status()
+        people = r.json().get("people", [])
+    except Exception as e:
+        logger.error("MLB people (pitch hand) API error: %s", e)
+        return {}
+    return {p.get("id"): p.get("pitchHand", {}).get("code") for p in people}
 
 
 def _fetch_today_games(date_str: str) -> list:

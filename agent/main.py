@@ -6,7 +6,7 @@ import sys
 import yaml
 
 from config.settings import CBS_COOKIE, DRY_RUN
-from config.season import baseball_in_season, OFFSEASON_NOTE
+from config.season import baseball_in_season, periods_warning, OFFSEASON_NOTE
 from cbs.auth import CBSAuth, CBSAuthError, CBSCookieExpiredError
 from cbs.roster import get_roster
 from cbs.waivers import get_available_players
@@ -95,7 +95,7 @@ def run_league(auth, league, sport, run_type, dry_run, history=None):
             print(f"  Free agents visible: {len(available)}")
             if sport == "baseball":
                 try:
-                    enrich_players(available[:200])
+                    enrich_players(available)
                 except Exception:
                     pass
         except Exception as e:
@@ -642,6 +642,8 @@ def main():
             if sport == "baseball" and not baseball_in_season(config):
                 print(f"\n{OFFSEASON_NOTE}")
                 continue
+            if sport == "baseball" and periods_warning():
+                print(f"\n{periods_warning()}")
             for league in leagues or []:
                 # A real league entry always has cbs_league_id -- this also
                 # filters out non-league list entries under a reserved key

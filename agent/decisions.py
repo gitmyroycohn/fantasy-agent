@@ -4,7 +4,7 @@ Decision engine -- runs per league and produces a list of recommended actions.
 import logging
 from datetime import datetime
 from data.models import Team, Matchup
-from mlb.teams import norm_name as _norm_name
+from mlb.teams import norm_name as _norm_name, canonical_team
 from sports.baseball.streaming import rank_streaming_sps
 from sports.baseball.categories import (
     analyze_matchup, priority_categories, summary_line,
@@ -159,10 +159,10 @@ def _h2h_decisions(auth, league_id, cfg, team, sport):
     waivers = fetch_waiver_wire(auth, league_id, sport, position="SP")
     waivers = _filter_active_roster(waivers, "SP wire")
     try:
-        enrich_players(waivers[:100])
+        enrich_players(waivers)
     except Exception as e:
         logger.warning("SP enrichment failed: %s", e)
-    _fp_enrich(waivers[:100], "SP wire")
+    _fp_enrich(waivers, "SP wire")
 
     # 3-week schedule lookahead
     sched_weeks   = []
@@ -234,8 +234,9 @@ def _h2h_decisions(auth, league_id, cfg, team, sport):
                 })
 
     if losing:
-        all_waivers = fetch_waiver_wire(auth, league_id, sport,
-                                        position="all", limit=200)
+        # No limit: CBS ownership is 0 for everyone, so a cap keeps only the
+        # start of the alphabet.
+        all_waivers = fetch_waiver_wire(auth, league_id, sport, position="all")
         all_waivers = _filter_active_roster(all_waivers, "H2H all wire")
         try:
             enrich_players(all_waivers)
@@ -279,8 +280,9 @@ def _roto_decisions(auth, league_id, cfg, team, sport):
     if warnings:
         actions.append({"type": "nl_eligibility_warnings", "warnings": warnings})
 
-    all_waivers = fetch_waiver_wire(auth, league_id, sport,
-                                    position="all", limit=200)
+    # No limit: CBS ownership is 0 for everyone, so a cap keeps only the
+    # start of the alphabet.
+    all_waivers = fetch_waiver_wire(auth, league_id, sport, position="all")
     all_waivers = _filter_active_roster(all_waivers, "roto wire")
     try:
         enrich_players(all_waivers)
@@ -653,9 +655,9 @@ def get_filtered_waiver_adds(
     # Game-day filter (only applies when explicitly requested via date=)
     if playing_on is not None:
         try:
-            playing_teams = teams_playing_today(playing_on)
+            playing_teams = {canonical_team(t) for t in teams_playing_today(playing_on)}
             waivers = [wp for wp in waivers
-                       if (wp.player.team or "").upper() in playing_teams]
+                       if canonical_team(wp.player.team or "") in playing_teams]
         except Exception as e:
             logger.warning("Game-day filter failed: %s", e)
 
