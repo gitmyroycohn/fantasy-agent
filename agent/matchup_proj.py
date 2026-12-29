@@ -30,7 +30,7 @@ from functools import lru_cache
 
 import requests
 
-from mlb.teams import mlb_to_cbs, norm_name as _norm
+from mlb.teams import mlb_to_cbs, norm_name as _norm, canonical_team
 
 logger = logging.getLogger(__name__)
 
@@ -246,8 +246,8 @@ def project_team_output(
         # HITTER — counting stats + AVG/OPS
         # ----------------------------------------------------------------
         if is_hitter:
-            team   = (p.team or "").upper()
-            games  = games_by_team.get(team, 6)
+            team   = canonical_team(p.team or "")
+            games  = {canonical_team(t): n for t, n in games_by_team.items()}.get(team, 6)
             g_mult = games / 6.0
 
             # HR, R, RBI, SB

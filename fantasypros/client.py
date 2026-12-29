@@ -26,6 +26,7 @@ _BASE = "https://api.fantasypros.com/public/v2/json"
 _CURRENT_SEASON = 2026
 
 
+from config.season import baseball_season
 from mlb.teams import norm_name as _norm
 
 
@@ -53,25 +54,25 @@ class FantasyProsClient:
 
     # ---- MLB projections ------------------------------------------------
 
-    def sp_projections(self, season: int = _CURRENT_SEASON,
+    def sp_projections(self, season: int | None = None,
                        proj_type: str = "ros") -> list[dict]:
         """ROS projections for all SPs. Returns list of player dicts."""
-        data = self._get(f"/mlb/{season}/projections",
+        data = self._get(f"/mlb/{season or baseball_season()}/projections",
                          {"position": "SP", "type": proj_type})
         return data.get("players", []) or data.get("player", [])
 
-    def rp_projections(self, season: int = _CURRENT_SEASON,
+    def rp_projections(self, season: int | None = None,
                        proj_type: str = "ros") -> list[dict]:
         """ROS projections for all RPs."""
-        data = self._get(f"/mlb/{season}/projections",
+        data = self._get(f"/mlb/{season or baseball_season()}/projections",
                          {"position": "RP", "type": proj_type})
         return data.get("players", []) or data.get("player", [])
 
     def hitter_projections(self, position: str = "H",
-                           season: int = _CURRENT_SEASON,
+                           season: int | None = None,
                            proj_type: str = "ros") -> list[dict]:
         """ROS projections for hitters. position: H, 1B, 2B, 3B, SS, OF, C, DH"""
-        data = self._get(f"/mlb/{season}/projections",
+        data = self._get(f"/mlb/{season or baseball_season()}/projections",
                          {"position": position, "type": proj_type})
         return data.get("players", []) or data.get("player", [])
 

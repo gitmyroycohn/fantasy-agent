@@ -19,7 +19,8 @@ import logging
 import requests
 from functools import lru_cache
 
-from mlb.teams import mlb_to_cbs, norm_name
+from config.season import baseball_season
+from mlb.teams import mlb_to_cbs, norm_name, canonical_team
 
 logger = logging.getLogger(__name__)
 
@@ -34,8 +35,9 @@ _PITCHER_POSITIONS = {"SP", "RP", "P"}
 # Public API
 # ---------------------------------------------------------------------------
 
-def enrich_roster(slots: list, season: int = 2026) -> None:
+def enrich_roster(slots: list, season: int | None = None) -> None:
     """Add MLB season stats to player.stats for each RosterSlot, in-place."""
+    season = season or baseball_season()
     p_db = _fetch_stats("pitching", season)
     h_db = _fetch_stats("hitting", season)
     found = 0
@@ -47,8 +49,9 @@ def enrich_roster(slots: list, season: int = 2026) -> None:
     logger.info("enrich_roster: %d/%d players enriched", found, len(slots))
 
 
-def enrich_players(waiver_players: list, season: int = 2026) -> None:
+def enrich_players(waiver_players: list, season: int | None = None) -> None:
     """Add MLB season stats to player.stats for each WaiverPlayer, in-place."""
+    season = season or baseball_season()
     p_db = _fetch_stats("pitching", season)
     h_db = _fetch_stats("hitting", season)
     found = 0
@@ -203,7 +206,7 @@ def _parse_stat(raw: dict, group: str) -> dict:
 
 def _lookup(player, p_db: dict, h_db: dict) -> dict:
     """Return the stat dict for a player, or {} if not found."""
-    team = (player.team or "").upper()
+    team = canonical_team(player.team or "")
     norm = norm_name(player.name)
     key  = f"{norm}_{team.lower()}"
 

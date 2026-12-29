@@ -98,6 +98,9 @@ def canonical_team(abbr: str) -> str:
 # Player name normalizer
 # ---------------------------------------------------------------------------
 
+_SUFFIX_RE = re.compile(r"[\s,]+(jr|sr|ii|iii|iv)\.?$")
+
+
 def norm_name(name: str) -> str:
     """
     Canonical player-name normalizer for cross-source matching.
@@ -114,6 +117,8 @@ def norm_name(name: str) -> str:
       "Ha-Seong Kim"     → "haseongkim"
     """
     # Decompose accented characters (é → e + combining accent) then drop non-ASCII
-    nfkd = unicodedata.normalize("NFKD", name)
-    ascii_name = nfkd.encode("ascii", "ignore").decode("ascii")
-    return re.sub(r"[^a-z0-9]", "", ascii_name.lower())
+    nfkd = unicodedata.normalize("NFKD", name or "")
+    ascii_name = nfkd.encode("ascii", "ignore").decode("ascii").lower().strip()
+    # CBS and MLB disagree on generational suffixes ("Bobby Witt" / "Witt Jr.").
+    ascii_name = _SUFFIX_RE.sub("", ascii_name)
+    return re.sub(r"[^a-z0-9]", "", ascii_name)

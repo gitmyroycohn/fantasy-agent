@@ -46,7 +46,7 @@ from datetime import date
 
 import requests
 
-from mlb.teams import mlb_to_cbs, norm_name
+from mlb.teams import mlb_to_cbs, norm_name, canonical_team
 
 logger = logging.getLogger(__name__)
 
@@ -129,11 +129,11 @@ def lineup_status_for(name: str, team: str, posted: dict) -> str:
     not_in_lineup fallback below.
     """
     norm = norm_name(name)
-    team_up = (team or "").upper()
+    team_up = canonical_team(team or "")
     entry = (posted or {}).get("players", {}).get(norm)
-    if entry is not None and (entry.get("team") or "").upper() == team_up:
+    if entry is not None and canonical_team(entry.get("team") or "") == team_up:
         return "confirmed"
-    if team_up in (posted or {}).get("posted_teams", set()):
+    if team_up in {canonical_team(t) for t in (posted or {}).get("posted_teams", set())}:
         return "not_in_lineup"
     return "unknown"
 
@@ -149,9 +149,9 @@ def batting_order_for(name: str, team: str, posted: dict) -> int | None:
     different team, reinforcing the same false "confirmed" impression.
     """
     norm = norm_name(name)
-    team_up = (team or "").upper()
+    team_up = canonical_team(team or "")
     entry = (posted or {}).get("players", {}).get(norm)
-    if entry is not None and (entry.get("team") or "").upper() == team_up:
+    if entry is not None and canonical_team(entry.get("team") or "") == team_up:
         return entry.get("batting_order")
     return None
 
