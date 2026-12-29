@@ -41,6 +41,7 @@ KNOWN DATA GAPS:
 from __future__ import annotations
 
 import logging
+from datetime import datetime, timezone
 
 from fantasypros.client import FantasyProsClient
 from sleeper.client import get_players, SleeperUnavailable
@@ -50,6 +51,42 @@ logger = logging.getLogger(__name__)
 
 def _norm(name: str) -> str:
     return name.strip().lower()
+
+
+_SIDELINED = {"out", "o", "doubtful", "d"}
+
+
+def _playing_chance(raw) -> float | None:
+    """Percent chance of playing, or None if the value is missing or its
+    unit is unclear (a bare "1" could mean 1% or 100%)."""
+    text = str(raw or "").strip()
+    try:
+        value = float(text.rstrip("%"))
+    except ValueError:
+        return None
+    if text.endswith("%") or value > 1:
+        return value
+    return value * 100 if "." in text else None
+
+
+def _conflicts(fp: dict | None, fp_status: str | None,
+               sleeper_status: str | None) -> list[str]:
+    """Reasons not to trust an Out/Doubtful status. Seen live 2026-12-06:
+    a player both feeds called Out (injury type NIR) played a full game."""
+    statuses = {_norm(str(s)) for s in (fp_status, sleeper_status) if s}
+    if not fp or not statuses & _SIDELINED:
+        return []
+    reasons = []
+    if _norm(str(fp.get("injury_type") or "")) == "nir":
+        reasons.append("NIR is not an injury")
+    chance = _playing_chance(fp.get("probability_of_playing"))
+    if chance is not None and chance >= 50:
+        reasons.append(f"{chance:.0f}% chance to play")
+    practices = [str(fp.get(f"practice_{i}") or "").strip() for i in (1, 2, 3)]
+    reported = [p for p in practices if p and p != "--"]
+    if reported and _norm(reported[-1]) in {"full", "healthy"}:
+        reasons.append(f"latest practice: {reported[-1]}")
+    return reasons
 
 
 def _fetch_fantasypros_injuries(fp_client: FantasyProsClient | None,
@@ -147,6 +184,8 @@ def get_injury_report(roster: list, fp_client: FantasyProsClient | None,
             ] if fp else None,
             "fp_probability_of_playing": (fp or {}).get("probability_of_playing"),
             "sleeper_status": sleeper_status,
+            "fp_updated": (fp or {}).get("injury_update_date"),
+            "conflicts": _conflicts(fp, fp_status, sleeper_status),
             "disagreement": bool(
                 fp_status and sleeper_status and _norm(fp_status) != _norm(sleeper_status)
             ),
@@ -154,4 +193,5 @@ def get_injury_report(roster: list, fp_client: FantasyProsClient | None,
         players_out.append(entry)
 
     notes = [n for n in (fp_note, sleeper_note) if n]
-    return {"available": True, "note": " | ".join(notes) if notes else None, "players": players_out}
+    return {"available": True, "note": " | ".join(notes) if notes else None, "players": players_out,
+            "as_of": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}

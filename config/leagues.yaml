@@ -20,6 +20,9 @@
 # period matchups (21-22) are TBA at time of writing; only the date bounds are
 # needed here.
 season_start: "2026-03-25"
+# Last day of the MLB regular season. Baseball analysis is skipped outside
+# season_start..season_end. Update both dates each spring.
+season_end: "2026-09-27"
 
 periods:
   - {n: 1,  start: "2026-03-25", end: "2026-04-05"}   # 12 days

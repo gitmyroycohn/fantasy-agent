@@ -84,6 +84,8 @@ from data.models import Team
 from mlb.clock import now_et, today_et
 from agent.football_matchups import get_matchup_result as _get_matchup_result
 from agent.football_injuries import get_injury_report as _get_injury_report
+from agent.main import load_leagues as _load_league_config
+from config.season import baseball_in_season, OFFSEASON_NOTE
 from agent.football_start_sit import football_start_sit as _football_start_sit
 from sleeper.client import get_state as _sleeper_state, SleeperUnavailable as _SleeperUnavailable
 
@@ -1584,10 +1586,14 @@ def daily_decisions(league_id: str = "all") -> str:
         if not leagues:
             return f"No league found matching '{league_id}'."
 
+        in_season = baseball_in_season(_load_league_config())
         buf = io.StringIO()
         original = sys.stdout
         sys.stdout = buf
         try:
+            if not in_season and any(s == "baseball" for _, s in leagues):
+                print(OFFSEASON_NOTE)
+                leagues = [(c, s) for c, s in leagues if s != "baseball"]
             for league_cfg, sport in leagues:
                 lid  = league_cfg["cbs_league_id"]
                 tid  = str(league_cfg["cbs_team_id"])
@@ -1740,6 +1746,7 @@ def get_injury_report(league_id: str = "all") -> str:
                 continue
             if report.get("note"):
                 out.append(f"  ⚠️  {report['note']}")
+            out.append(f"  Fetched {report['as_of']}. Official game-day inactives are not checked.")
 
             if not report["players"]:
                 out.append("  No flagged injuries on your roster.")
@@ -1748,7 +1755,7 @@ def get_injury_report(league_id: str = "all") -> str:
             for p in report["players"]:
                 fp_part = ""
                 if p["fp_status"]:
-                    practice = "/".join(x for x in (p["fp_practice"] or []) if x) or "n/a"
+                    practice = "/".join(x or "--" for x in (p["fp_practice"] or [])) or "n/a"
                     fp_part = f"FantasyPros={p['fp_status']}"
                     if p["fp_injury_type"]:
                         fp_part += f" ({p['fp_injury_type']}, practice={practice})"
@@ -1757,6 +1764,10 @@ def get_injury_report(league_id: str = "all") -> str:
                 sleeper_part = f"Sleeper={p['sleeper_status']}" if p["sleeper_status"] else ""
                 pieces = [x for x in (fp_part, sleeper_part) if x]
                 flag = "  ⚠️ SOURCES DISAGREE" if p["disagreement"] else ""
+                if p["conflicts"]:
+                    flag += f"  ⚠️ CONFLICT, UNVERIFIED ({'; '.join(p['conflicts'])})"
+                if p["fp_updated"]:
+                    flag += f"  [FantasyPros updated {p['fp_updated']}]"
                 out.append(f"  {p['name']} ({p['position']}): {'  |  '.join(pieces)}{flag}")
 
         return _respond("\n".join(out))
@@ -1835,6 +1846,7 @@ def football_start_sit(league_id: str = "all", position: str | None = None) -> s
                 if inj.get("available"):
                     injury_by_name = {
                         p["name"].strip().lower(): (p["fp_status"] or p["sleeper_status"])
+                        + (" (CONFLICT, UNVERIFIED)" if p["conflicts"] else "")
                         for p in inj["players"]
                     }
             except Exception as e:

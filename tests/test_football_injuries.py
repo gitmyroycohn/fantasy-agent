@@ -113,3 +113,33 @@ def test_both_sources_actually_failing_returns_unavailable():
     assert report["players"] == []
     assert "fantasypros" in report["note"].lower()
     assert "down" in report["note"]
+
+
+def test_nir_out_is_flagged_as_conflict_not_trusted():
+    # 2026-12-06 incident: both feeds said Out, the player played.
+    roster = [_rs("Justin Jefferson", "WR")]
+    fp_client = _FakeFPClient([
+        {"name": "Justin Jefferson", "status": "OUT", "injury_type": "NIR",
+         "practice_1": "Limit", "practice_2": "--", "practice_3": "--",
+         "probability_of_playing": "1"},
+    ])
+    sleeper_players = {"1": {"full_name": "Justin Jefferson", "injury_status": "Out"}}
+
+    with patch("agent.football_injuries.get_players", return_value=sleeper_players):
+        report = get_injury_report(roster, fp_client, season=2026, week=13)
+
+    assert report["players"][0]["conflicts"] == ["NIR is not an injury"]
+    assert report["as_of"]
+
+
+def test_ordinary_out_has_no_conflict():
+    roster = [_rs("Saquon Barkley", "RB")]
+    fp_client = _FakeFPClient([
+        {"name": "Saquon Barkley", "status": "Out", "injury_type": "Knee",
+         "practice_3": "DNP", "probability_of_playing": "0%"},
+    ])
+
+    with patch("agent.football_injuries.get_players", return_value={}):
+        report = get_injury_report(roster, fp_client, season=2026, week=2)
+
+    assert report["players"][0]["conflicts"] == []

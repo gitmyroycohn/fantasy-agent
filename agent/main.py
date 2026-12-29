@@ -6,6 +6,7 @@ import sys
 import yaml
 
 from config.settings import CBS_COOKIE, DRY_RUN
+from config.season import baseball_in_season, OFFSEASON_NOTE
 from cbs.auth import CBSAuth, CBSAuthError, CBSCookieExpiredError
 from cbs.roster import get_roster
 from cbs.waivers import get_available_players
@@ -637,6 +638,9 @@ def main():
                           f"pipeline -- config only; skipping)")
                 continue
             if args.sport not in ("all", sport):
+                continue
+            if sport == "baseball" and not baseball_in_season(config):
+                print(f"\n{OFFSEASON_NOTE}")
                 continue
             for league in leagues or []:
                 # A real league entry always has cbs_league_id -- this also
